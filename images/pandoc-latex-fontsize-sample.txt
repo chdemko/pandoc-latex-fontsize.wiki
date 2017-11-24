@@ -1,0 +1,18 @@
+---
+pandoc-latex-fontsize:
+  - classes: [smallcontent]
+    size: tiny
+  - classes: [largecontent, important]
+    size: huge
+---
+
+::: smallcontent :::
+This is small content
+::::::::::::::::::::
+
+This is normal content, [small span]{.smallcontent} and `big code`{.largecontent .important}.
+
+~~~smallcontent
+And a piece of small code.
+~~~
+
