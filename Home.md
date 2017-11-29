@@ -33,6 +33,7 @@ The font size specified must be either:
 
 which are the name of LaTeX font sizes.
 
+It's also possible to set a specific LaTeX font size using the `latex-fontsize` attribute.
 Example
 -------
 
